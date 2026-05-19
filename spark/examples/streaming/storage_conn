@@ -1,0 +1,4 @@
+[Rustfs]
+accessKeyId = dataops
+secretAccessKey = Ankara06
+bucket_name = datasets
