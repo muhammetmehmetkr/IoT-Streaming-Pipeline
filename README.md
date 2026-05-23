@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="images/architecture.png" width="80%">
-</p>
+![arc](/images/architecture.png)
 
 This project demonstrates a stateless streaming pipeline using:
 - Apache Spark
